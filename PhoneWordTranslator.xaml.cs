@@ -56,4 +56,9 @@ public partial class PhoneWordTranslator : ContentPage
             }
         }
     }
+
+    private void OnSwiped(object sender, SwipedEventArgs e)
+    {
+        Shell.Current.GoToAsync("..");
+    }
 }

@@ -20,5 +20,10 @@ public partial class MainPage : ContentPage
 
 		SemanticScreenReader.Announce(CounterBtn.Text);
 	}
+
+	private void OnNavigateClicked(object sender, EventArgs e)
+	{
+		Shell.Current.GoToAsync("PhoneWordTranslator");
+	}
 }
 

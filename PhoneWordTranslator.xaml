@@ -3,6 +3,9 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MyMauiApp.PhoneWordTranslator">
     <VerticalStackLayout Spacing="15" Padding="20">
+        <VerticalStackLayout.GestureRecognizers>
+            <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
+        </VerticalStackLayout.GestureRecognizers>
         <Label Text="Enter a Phoneword:" FontSize="20" />
         <Entry x:Name="PhonewordText" Text="9-MAUI-DNET" />
         <Button x:Name="TranslateButton" Text="Translate" Clicked="OnTranslate" />
