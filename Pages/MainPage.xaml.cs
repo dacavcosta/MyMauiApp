@@ -23,7 +23,18 @@ public partial class MainPage : ContentPage
 
 	private void OnNavigateClicked(object sender, EventArgs e)
 	{
-		Shell.Current.GoToAsync("PhoneWordTranslator");
+		switch (sender)
+		{
+			case Button btn when btn == ToPhoneWordTranslatorBtn:
+				Shell.Current.GoToAsync("PhoneWordTranslator");
+				break;
+			case Button btn when btn == ToNotesBtn:
+				Shell.Current.GoToAsync("Notes");
+				break;
+			default:
+				break;
+		}
+		// Shell.Current.GoToAsync("PhoneWordTranslator");
 	}
 }
 

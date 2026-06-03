@@ -6,5 +6,6 @@ public partial class AppShell : Shell
     {
         InitializeComponent();
         Routing.RegisterRoute("PhoneWordTranslator", typeof(PhoneWordTranslator));
+        Routing.RegisterRoute("Notes", typeof(Notes));
     }
 }

@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+<local:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MyMauiApp"
              x:Class="MyMauiApp.PhoneWordTranslator">
     <VerticalStackLayout Spacing="15" Padding="20">
-        <VerticalStackLayout.GestureRecognizers>
+        <!-- <VerticalStackLayout.GestureRecognizers>
             <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
-        </VerticalStackLayout.GestureRecognizers>
+        </VerticalStackLayout.GestureRecognizers> -->
         <Label Text="Enter a Phoneword:" FontSize="20" />
         <Entry x:Name="PhonewordText" Text="9-MAUI-DNET" />
         <Button x:Name="TranslateButton" Text="Translate" Clicked="OnTranslate" />
         <Button x:Name="CallButton" Text="Call" Clicked="OnCall" IsEnabled="False" />
     </VerticalStackLayout>
 
-</ContentPage>
+</local:BasePage>

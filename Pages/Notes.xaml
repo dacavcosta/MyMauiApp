@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<local:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MyMauiApp"
+             x:Class="MyMauiApp.Notes"
+             BackgroundColor="{x:Static Member=local:SharedResources.BackgroundColor}">
+    <local:BasePage.Triggers>
+        <DataTrigger TargetType="local:BasePage"
+                     Binding="{Binding Source={x:Reference HighContrastSwitch}, Path=IsToggled}"
+                     Value="True">
+            <Setter Property="BackgroundColor" Value="{x:Static Member=local:SharedResources.BackgroundColorHighContrast}"/>
+        </DataTrigger>
+    </local:BasePage.Triggers>
+    <VerticalStackLayout Padding="{OnPlatform iOS='30,60,30,30',Default='30'}" Spacing="10">
+        <Switch x:Name="HighContrastSwitch"
+                HorizontalOptions="End"
+                OffColor="DarkGray"
+                OnColor="{x:Static Member=local:SharedResources.ComponentBackgroundColor}"
+                ThumbColor="{x:Static Member=local:SharedResources.FontColor}" />
+        <Label Text="Notes"
+                HorizontalOptions="Center"
+                FontAttributes="Bold"
+                TextColor="{x:Static Member=local:SharedResources.FontColor}">
+            <Label.Triggers>
+                <DataTrigger TargetType="Label"
+                            Binding="{Binding Source={x:Reference HighContrastSwitch}, Path=IsToggled}"
+                            Value="True">
+                    <Setter Property="TextColor" Value="{x:Static Member=local:SharedResources.FontColorHighContrast}"/>
+                </DataTrigger>
+            </Label.Triggers>
+        </Label>
+        <Editor x:Name="Editor"
+                Placeholder="Enter your note"
+                HeightRequest="100"
+                TextColor="{x:Static Member=local:SharedResources.FontColor}">
+            <Editor.Triggers>
+                <DataTrigger TargetType="Editor"
+                            Binding="{Binding Source={x:Reference HighContrastSwitch}, Path=IsToggled}"
+                            Value="True">
+                    <Setter Property="TextColor" Value="{x:Static Member=local:SharedResources.FontColorHighContrast}"/>
+                </DataTrigger>
+            </Editor.Triggers>
+        </Editor>
+        <Grid ColumnDefinitions="Auto, 30, Auto"
+              HorizontalOptions="Center">
+            <Button Grid.Column="0"
+                    Text="Save" 
+                    WidthRequest="100"
+                    FontAttributes="Bold"
+                    TextColor="{x:Static Member=local:SharedResources.FontColor}"
+                    BackgroundColor="{x:Static Member=local:SharedResources.ComponentBackgroundColor}"
+                    Clicked="OnSaveButtonClicked">
+                <Button.Triggers>
+                    <DataTrigger TargetType="Button"
+                                Binding="{Binding Source={x:Reference HighContrastSwitch}, Path=IsToggled}"
+                                Value="True">
+                        <Setter Property="TextColor" Value="{x:Static Member=local:SharedResources.FontColorHighContrast}"/>
+                        <Setter Property="BackgroundColor" Value="{x:Static Member=local:SharedResources.ComponentBackgroundColorHighContrast}"/>
+                    </DataTrigger>
+                </Button.Triggers>
+            </Button>
+            <Button Grid.Column="2"
+                    Text="Delete" 
+                    WidthRequest="100"
+                    FontAttributes="Bold"
+                    TextColor="{x:Static Member=local:SharedResources.FontColor}" 
+                    BackgroundColor="{x:Static Member=local:SharedResources.ComponentBackgroundColor}"
+                    Clicked="OnDeleteButtonClicked">
+                <Button.Triggers>
+                    <DataTrigger TargetType="Button"
+                                Binding="{Binding Source={x:Reference HighContrastSwitch}, Path=IsToggled}"
+                                Value="True">
+                        <Setter Property="TextColor" Value="{x:Static Member=local:SharedResources.FontColorHighContrast}"/>
+                        <Setter Property="BackgroundColor" Value="{x:Static Member=local:SharedResources.ComponentBackgroundColorHighContrast}"/>
+                    </DataTrigger>
+                </Button.Triggers>
+            </Button>
+        </Grid>
+    </VerticalStackLayout>
+</local:BasePage>

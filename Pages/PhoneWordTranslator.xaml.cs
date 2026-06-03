@@ -2,7 +2,7 @@
 
 namespace MyMauiApp;
 
-public partial class PhoneWordTranslator : ContentPage
+public partial class PhoneWordTranslator : BasePage
 {
     //
 
@@ -57,8 +57,8 @@ public partial class PhoneWordTranslator : ContentPage
         }
     }
 
-    private void OnSwiped(object sender, SwipedEventArgs e)
-    {
-        Shell.Current.GoToAsync("..");
-    }
+    // private void OnSwiped(object sender, SwipedEventArgs e)
+    // {
+    //     Shell.Current.GoToAsync("..");
+    // }
 }

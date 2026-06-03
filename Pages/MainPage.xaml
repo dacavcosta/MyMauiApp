@@ -35,13 +35,21 @@
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Center" />
             
-            <HorizontalStackLayout HorizontalOptions="Center">
-                <Button  x:Name="ToPhoneWordTranslatorBtn"
-                    Text="Phone Word Translator"
+            <Grid ColumnDefinitions="auto, 10, auto" HorizontalOptions="Center">
+                <Button x:Name="ToPhoneWordTranslatorBtn"
+                    Text="Translator"
                     SemanticProperties.Hint="Goes to the Phone Word Translator page"
                     Clicked="OnNavigateClicked"
-                    HorizontalOptions="Center" />
-            </HorizontalStackLayout>
+                    HorizontalOptions="Center" 
+                    Grid.Column="0"/>
+
+                <Button x:Name="ToNotesBtn"
+                    Text="Notes"
+                    SemanticProperties.Hint="Goes to the Notes page"
+                    Clicked="OnNavigateClicked"
+                    HorizontalOptions="Center" 
+                    Grid.Column="2"/>
+            </Grid>
 
         </VerticalStackLayout>
     </ScrollView>
