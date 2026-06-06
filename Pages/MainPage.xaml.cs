@@ -31,6 +31,9 @@ public partial class MainPage : ContentPage
 			case Button btn when btn == ToNotesBtn:
 				Shell.Current.GoToAsync("Notes");
 				break;
+			case Button btn when btn == ToAlignmentBtn:
+				Shell.Current.GoToAsync("Alignment");
+				break;
 			default:
 				break;
 		}
