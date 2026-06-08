@@ -8,5 +8,6 @@ public partial class AppShell : Shell
         Routing.RegisterRoute("PhoneWordTranslator", typeof(PhoneWordTranslator));
         Routing.RegisterRoute("Notes", typeof(Notes));
         Routing.RegisterRoute("Alignment", typeof(Alignment));
+        Routing.RegisterRoute("TipCalculator", typeof(TipCalculator));
     }
 }

@@ -1,5 +1,7 @@
 ﻿namespace MyMauiApp;
 
+using MauiIcons.Fluent;
+
 public static class MauiProgram
 {
 	public static MauiApp CreateMauiApp()
@@ -11,7 +13,8 @@ public static class MauiProgram
 			{
 				fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
 				fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-			});
+			})
+			.UseFluentMauiIcons();
 
 		return builder.Build();
 	}
