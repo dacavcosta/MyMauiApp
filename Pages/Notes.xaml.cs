@@ -13,6 +13,11 @@ public partial class Notes : BasePage
         {
             Editor.Text = File.ReadAllText(_fileName);
         }
+
+        ThemeSwitch.Toggled += (e, s) =>
+        {
+            Application.Current.UserAppTheme = s.Value? AppTheme.Dark : AppTheme.Light;
+        };
     }
 
     void OnSaveButtonClicked(object sender, EventArgs e)
