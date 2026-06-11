@@ -9,5 +9,6 @@ public partial class AppShell : Shell
         Routing.RegisterRoute("Notes", typeof(Notes));
         Routing.RegisterRoute("Alignment", typeof(Alignment));
         Routing.RegisterRoute("TipCalculator", typeof(TipCalculator));
+        Routing.RegisterRoute("WeatherClient", typeof(WeatherClient));
     }
 }

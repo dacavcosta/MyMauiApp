@@ -39,6 +39,9 @@ public partial class MainPage : ContentPage
 			case Button btn when btn == ToTipCalculatorBtn:
 				await Shell.Current.GoToAsync("TipCalculator");
 				break;
+			case Button btn when btn == ToWeatherClientBtn:
+				await Shell.Current.GoToAsync("WeatherClient");
+				break;
 			default:
 				break;
 		}

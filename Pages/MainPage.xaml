@@ -36,7 +36,7 @@
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Center" />
             
-            <Grid ColumnDefinitions="auto, 10, auto, 10, auto, 10, auto" HorizontalOptions="Center">
+            <Grid ColumnDefinitions="auto, 10, auto, 10, auto, 10, auto, 10, auto" HorizontalOptions="Center">
                 <Button x:Name="ToPhoneWordTranslatorBtn"
                     Padding="5"
                     ImageSource="{mi:Fluent Icon=PhoneShake20}"
@@ -65,6 +65,13 @@
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
                     Grid.Column="6"/>
+                <Button x:Name="ToWeatherClientBtn"
+                    Padding="5"
+                    ImageSource="{mi:Fluent Icon=WeatherHaze20}"
+                    SemanticProperties.Hint="Goes to the Weather Client page"
+                    Clicked="OnNavigateClicked"
+                    HorizontalOptions="Center"
+                    Grid.Column="8"/>
             </Grid>
 
         </VerticalStackLayout>

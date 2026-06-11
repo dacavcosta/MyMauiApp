@@ -3,37 +3,25 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:local="clr-namespace:MyMauiApp"
              x:Class="MyMauiApp.TipCalculator">
-    <VerticalStackLayout Padding="40" Spacing="10">
-        <HorizontalStackLayout Spacing="10">
-            <Label Text="Bill $" WidthRequest="100" VerticalOptions="Center"/>
-            <Entry x:Name="billEntry" Keyboard="Numeric" />
-        </HorizontalStackLayout>
+    <Grid RowDefinitions="Auto, Auto, Auto, *, Auto, Auto, Auto" ColumnDefinitions="*,*" Padding="40">
+        <Label Grid.Row="0" Grid.Column="0" Text="Bill $" VerticalOptions="Center"/>
+        <Entry Grid.Row="0" Grid.Column="1" x:Name="billEntry" Keyboard="Numeric" />
 
-        <HorizontalStackLayout Margin="0,20,0,0" Spacing="10">
-            <Label Text="Tip $" WidthRequest="100" />
-            <Label x:Name="tipOutput" />
-        </HorizontalStackLayout>
+        <Label Grid.Row="1" Grid.Column="0" Text="Tip $" />
+        <Label Grid.Row="1" Grid.Column="1" x:Name="tipOutput" />
 
-        <HorizontalStackLayout Spacing="10">
-            <Label Text="Total $" WidthRequest="100" />
-            <Label x:Name="totalOutput" />
-        </HorizontalStackLayout>
+        <Label Grid.Row="2" Grid.Column="0" Text="Total $" />
+        <Label Grid.Row="2" Grid.Column="1" x:Name="totalOutput" />
 
-        <HorizontalStackLayout VerticalOptions="End" Spacing="10">
-            <Label Text="Tip Percentage" WidthRequest="100"/>
-            <Label x:Name="tipPercentage" />
-        </HorizontalStackLayout>
+        <Label Grid.Row="3" Grid.Column="0" Text="Tip Percentage"/>
+        <Label Grid.Row="3" Grid.Column="1" x:Name="tipPercentage" />
 
-        <Slider x:Name="tipPercentageSlider" Minimum="0" Maximum="100" />
+        <Slider Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" x:Name="tipPercentageSlider" Minimum="0" Maximum="100" />
 
-        <HorizontalStackLayout  Margin="0,20,0,0" Spacing="10">
-            <Button x:Name="NormalTip" Text="15%" WidthRequest="100" HorizontalOptions="Center" />
-            <Button x:Name="GenerousTip" Text="20%" WidthRequest="100" HorizontalOptions="Center" />
-        </HorizontalStackLayout>
+        <Button Grid.Row="5" Grid.Column="0" Margin="5" x:Name="NormalTip" Text="15%" />
+        <Button Grid.Row="5" Grid.Column="1" Margin="5" x:Name="GenerousTip" Text="20%"/>
 
-        <HorizontalStackLayout Margin="0,20,0,0" Spacing="10">
-            <Button x:Name="roundDown" Text="Round Down" WidthRequest="100" HorizontalOptions="Center" />
-            <Button x:Name="roundUp" Text="Round Up" WidthRequest="100" HorizontalOptions="Center" />
-        </HorizontalStackLayout>
-    </VerticalStackLayout>
+        <Button Grid.Row="6" Grid.Column="0" Margin="5" x:Name="roundDown" Text="Round Down" />
+        <Button Grid.Row="6" Grid.Column="1" Margin="5" x:Name="roundUp" Text="Round Up" />
+    </Grid>
 </local:BasePage>
