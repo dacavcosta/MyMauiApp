@@ -35,8 +35,12 @@
                 SemanticProperties.Hint="Counts the number of times you click"
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Center" />
+
+            <Button mi:MauiIcon.Value="{mi:Fluent Icon=PhoneShake20}" />
             
             <Grid ColumnDefinitions="auto, 10, auto, 10, auto, 10, auto, 10, auto" HorizontalOptions="Center">
+                <!--  -->
+                
                 <Button x:Name="ToPhoneWordTranslatorBtn"
                     Padding="5"
                     ImageSource="{mi:Fluent Icon=PhoneShake20}"

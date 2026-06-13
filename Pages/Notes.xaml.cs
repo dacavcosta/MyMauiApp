@@ -14,6 +14,8 @@ public partial class Notes : BasePage
             Editor.Text = File.ReadAllText(_fileName);
         }
 
+        ThemeSwitch.IsToggled = Application.Current.UserAppTheme == AppTheme.Dark; 
+
         ThemeSwitch.Toggled += (e, s) =>
         {
             Application.Current.UserAppTheme = s.Value? AppTheme.Dark : AppTheme.Light;

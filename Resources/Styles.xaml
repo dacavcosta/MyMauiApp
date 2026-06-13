@@ -3,7 +3,7 @@
 <ResourceDictionary 
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:iconCore="clr-namespace:MauiIcons.Core;assembly=MauiIcons.Core">
+    xmlns:mi="clr-namespace:MauiIcons.Core;assembly=MauiIcons.Core">
 
     <Style TargetType="ActivityIndicator">
         <Setter Property="Color" Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
@@ -30,32 +30,30 @@
         <Setter Property="CornerRadius" Value="8"/>
         <Setter Property="Padding" Value="14,10"/>
 
-        <Setter Property="BackgroundColor" Value="{StaticResource Primary}" />
-        <Setter Property="TextColor" Value="{StaticResource White}" />
-        <Setter Property="iconCore:MauiIcon.IconColor" Value="{StaticResource White}" />
+        <Setter Property="BackgroundColor" Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource Primary}}" />
+        
+        <Setter Property="mi:MauiIcon.IconColor" Value="{StaticResource White}" />
 
         <Setter Property="VisualStateManager.VisualStateGroups">
-        <VisualStateGroupList>
-            <VisualStateGroup x:Name="CommonStates">
-                <VisualState x:Name="Normal" />
+            <VisualStateGroupList>
+                <VisualStateGroup x:Name="CommonStates">
+                    <VisualState x:Name="Normal" />
                     <VisualState x:Name="Disabled">
                         <VisualState.Setters>
-                        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkGray}, Dark={StaticResource LightGray}}" />
-                        <Setter Property="BackgroundColor" Value="{AppThemeBinding Light={StaticResource LightGray}, Dark={StaticResource DarkGray}}" />
-                    </VisualState.Setters>
-                </VisualState>
-            </VisualStateGroup>
-        </VisualStateGroupList>
+                            <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkGray}, Dark={StaticResource LightGray}}" />
+                            <Setter Property="BackgroundColor" Value="{AppThemeBinding Light={StaticResource LightGray}, Dark={StaticResource DarkGray}}" />
+                        </VisualState.Setters>
+                    </VisualState>
+                </VisualStateGroup>
+            </VisualStateGroupList>
         </Setter>
 
-        <!-- O SEGREDO DO DRY: Triggers que redefinem tudo mudando para o TEMA ESCURO -->
         <Style.Triggers>
-            <DataTrigger TargetType="Button"
-            Binding="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=RequestedTheme}"
-            Value="Dark">
-                <Setter Property="BackgroundColor" Value="{StaticResource White}" />
-                <Setter Property="TextColor" Value="{StaticResource Primary}" />
-                <Setter Property="iconCore:MauiIcon.IconColor" Value="{StaticResource Primary}" />
+            <DataTrigger TargetType="Button" 
+                        Binding="{Binding Source={x:Static Application.Current}, Path=RequestedTheme}" 
+                        Value="Dark">
+                <Setter Property="mi:MauiIcon.IconColor" Value="{StaticResource Primary}" />
             </DataTrigger>
         </Style.Triggers>
     </Style>

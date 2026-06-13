@@ -1,7 +1,5 @@
 ﻿namespace MyMauiApp;
 
-using MauiIcons.Core;
-
 public partial class MainPage : ContentPage
 {
 	int count = 0;
