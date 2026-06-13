@@ -36,8 +36,6 @@
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Center" />
 
-            <Button mi:MauiIcon.Value="{mi:Fluent Icon=PhoneShake20}" />
-            
             <Grid ColumnDefinitions="auto, 10, auto, 10, auto, 10, auto, 10, auto" HorizontalOptions="Center">
                 <!--  -->
                 
