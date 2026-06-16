@@ -37,43 +37,56 @@
                 HorizontalOptions="Center" />
 
             <Grid ColumnDefinitions="auto, 10, auto, 10, auto, 10, auto, 10, auto" HorizontalOptions="Center">
-                <!--  -->
-                
                 <Button x:Name="ToPhoneWordTranslatorBtn"
                     Padding="5"
-                    ImageSource="{mi:Fluent Icon=PhoneShake20}"
                     SemanticProperties.Hint="Goes to the Phone Word Translator page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center" 
-                    Grid.Column="0"/>
+                    Grid.Column="0">
+                    <Button.ImageSource><!--PhoneShake20-->
+                        <FontImageSource Glyph="&#xe968;" />
+                    </Button.ImageSource>
+                </Button>
                 <Button x:Name="ToNotesBtn"
                     Padding="5"
-                    ImageSource="{mi:Fluent Icon=Notepad20}"
                     SemanticProperties.Hint="Goes to the Notes page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center" 
-                    Grid.Column="2"/>
+                    Grid.Column="2">
+                    <Button.ImageSource><!--Notepad20-->
+                        <FontImageSource Glyph="&#xf576;" />
+                    </Button.ImageSource>
+                </Button>
                 <Button x:Name="ToAlignmentBtn"
                     Padding="5"
-                    ImageSource="{mi:Fluent Icon=AlignCenterVertical20}"
                     SemanticProperties.Hint="Goes to the Alignment page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
-                    Grid.Column="4"/>
+                    Grid.Column="4">
+                    <Button.ImageSource><!--AlignCenterVertical20-->
+                        <FontImageSource Glyph="&#xe02b;" />
+                    </Button.ImageSource>
+                </Button>
                 <Button x:Name="ToTipCalculatorBtn"
                     Padding="5"
-                    ImageSource="{mi:Fluent Icon=Calculator20}"
                     SemanticProperties.Hint="Goes to the Tip Calculator page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
-                    Grid.Column="6"/>
+                    Grid.Column="6">
+                    <Button.ImageSource><!--Calculator20-->
+                        <FontImageSource Glyph="&#xf20a;" />
+                    </Button.ImageSource>
+                </Button>
                 <Button x:Name="ToWeatherClientBtn"
                     Padding="5"
-                    ImageSource="{mi:Fluent Icon=WeatherHaze20}"
                     SemanticProperties.Hint="Goes to the Weather Client page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
-                    Grid.Column="8"/>
+                    Grid.Column="8">
+                    <Button.ImageSource><!--WeatherHaze20-->
+                        <FontImageSource Glyph="&#xee41;" />
+                    </Button.ImageSource>
+                </Button>
             </Grid>
 
         </VerticalStackLayout>

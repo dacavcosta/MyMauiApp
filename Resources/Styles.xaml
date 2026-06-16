@@ -33,7 +33,7 @@
         <Setter Property="BackgroundColor" Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
         <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource Primary}}" />
 
-        <Setter Property="mi:MauiIcon.IconColor" Value="{StaticResource White}" />
+        <!-- <Setter Property="mi:MauiIcon.IconColor" Value="{StaticResource White}" /> -->
 
         <Setter Property="VisualStateManager.VisualStateGroups">
             <VisualStateGroupList>
@@ -49,13 +49,18 @@
             </VisualStateGroupList>
         </Setter>
 
-        <Style.Triggers>
-        <DataTrigger TargetType="Button" 
-                     Binding="{Binding Source={x:Static Application.Current}, Path=RequestedTheme}" 
-                     Value="Dark">
-            <Setter Property="mi:MauiIcon.IconColor" Value="{StaticResource Primary}" />
-        </DataTrigger>
-    </Style.Triggers>
+        <!-- <Style.Triggers>
+            <DataTrigger TargetType="Button" 
+                        Binding="{Binding Source={x:Static Application.Current}, Path=RequestedTheme}" 
+                        Value="Dark">
+                <Setter Property="mi:MauiIcon.IconColor" Value="{StaticResource Primary}" />
+            </DataTrigger>
+        </Style.Triggers> -->
+    </Style>
+
+    <Style TargetType="FontImageSource">
+        <Setter Property="FontFamily" Value="FluentIcons" /> 
+        <Setter Property="Color" Value="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource Primary}}" />
     </Style>
 
     <Style TargetType="CheckBox">
