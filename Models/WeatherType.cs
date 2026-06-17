@@ -2,6 +2,6 @@
 
 public enum WeatherType
 {
-    Sunny,
-    Cloudy
+    Sunny = 1,
+    Cloudy = 2
 }

@@ -15,7 +15,7 @@ internal static class WeatherServer
         WeatherData data = new()
         {
             Temperature = Random.Shared.Next(30, 99),
-            Condition = (WeatherType)Random.Shared.Next(0, totalWeatherTypes),
+            Condition = (WeatherType)Random.Shared.Next(1, totalWeatherTypes + 1),
             Humidity = Random.Shared.Next(0, 101),
             Precipitation = Random.Shared.Next(0, 101),
             Wind = Random.Shared.Next(0, 30)

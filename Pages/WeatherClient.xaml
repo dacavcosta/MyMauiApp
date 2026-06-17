@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <local:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:mi="http://www.aathifmahir.com/dotnet/2022/maui/icons"
              xmlns:local="clr-namespace:MyMauiApp"
+             xmlns:cvt="clr-namespace:MyMauiApp.Converters"
              x:Class="MyMauiApp.WeatherClient">
+    <local:BasePage.Resources>
+        <cvt:WeatherConditionsToImageConverter x:Key="WeatherConditionsToImageConverter" />
+    </local:BasePage.Resources>
     <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="5">
         <VerticalStackLayout>
             <Label Text="Welcome to the weather app! Press the 'Refresh' button to get the latest forecast. Remember to provide an address for the forecast!" />
@@ -16,7 +21,15 @@
             <BoxView BackgroundColor="Black" HeightRequest="4" Margin="2,10" />
             <Grid Grid.Row="2" RowDefinitions="Auto, Auto, Auto, Auto, Auto" ColumnDefinitions="Auto, Auto" Margin="0,5,0,0">
                 <Label Grid.Row="0" Grid.Column="0" Text="Condition" VerticalOptions="Center" />
-                <Image x:Name="imgCondition" Grid.Row="0" Grid.Column="1" HeightRequest="25" WidthRequest="25" Source="question.png" HorizontalOptions="Start" />
+                <!-- <Image x:Name="imgCondition" Grid.Row="0" Grid.Column="1" HeightRequest="25" WidthRequest="25" Source="question.png" HorizontalOptions="Start" /> -->
+                <!-- <mi:MauiIcon Icon="{Binding Condition, Converter={StaticResource WeatherConditionsToImageConverter}}"/> -->
+                <Image x:Name="imgCondition" Grid.Row="0" Grid.Column="1" HeightRequest="25" WidthRequest="25"
+                    Source="{mi:Fluent Icon={
+                        Binding Condition, Converter={
+                            StaticResource WeatherConditionsToImageConverter}}, 
+                        IconColor={AppThemeBinding
+                            Light={StaticResource Primary}, 
+                            Dark={StaticResource White}}}" />
                 <Label Grid.Row="1" Grid.Column="0" Text="Temperature" Margin="0,0,20,0" />
                 <Label x:Name="lblTemperature" Grid.Row="1" Grid.Column="1" Text="{Binding Temperature}" />
                 <Label Grid.Row="2" Grid.Column="0" Text="Humidity" Margin="0,0,20,0" />
