@@ -2,6 +2,7 @@
 
 public partial class App : Application
 {
+	public static ViewModels.MovieListViewModel? MainViewModel { get; private set; }
 	public App()
 	{
 		InitializeComponent();
@@ -16,6 +17,9 @@ public partial class App : Application
         window.Width = 500;
         window.Height = 300;
 #endif
-			return window;
+		MainViewModel = new();
+		MainViewModel.RefreshMovies().ContinueWith((s) => { });
+		
+		return window;
     }
 }

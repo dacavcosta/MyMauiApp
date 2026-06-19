@@ -6,9 +6,9 @@
     xmlns:local="clr-namespace:MyMauiApp"
     Shell.FlyoutBehavior="Disabled"
     Title="MAUI Examples App">
-
-    <ShellContent
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
-
+    <!-- <ShellSection Route="home"> -->
+        <ShellContent
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="Home" />
+    <!-- </ShellSection> -->
 </Shell>

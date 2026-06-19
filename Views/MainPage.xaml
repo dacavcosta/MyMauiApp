@@ -36,13 +36,15 @@
                 Clicked="OnCounterClicked"
                 HorizontalOptions="Center" />
 
-            <Grid ColumnDefinitions="auto, 10, auto, 10, auto, 10, auto, 10, auto" HorizontalOptions="Center">
+            <Grid HorizontalOptions="Center" VerticalOptions="Center"
+                ColumnDefinitions="auto, auto, auto, auto, auto" ColumnSpacing="10"
+                RowDefinitions="auto, auto" RowSpacing="5">
                 <Button x:Name="ToPhoneWordTranslatorBtn"
                     Padding="5"
                     SemanticProperties.Hint="Goes to the Phone Word Translator page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center" 
-                    Grid.Column="0">
+                    Grid.Column="0" Grid.Row="0">
                     <Button.ImageSource><!--PhoneShake20-->
                         <FontImageSource Glyph="&#xe968;" />
                     </Button.ImageSource>
@@ -52,7 +54,7 @@
                     SemanticProperties.Hint="Goes to the Notes page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center" 
-                    Grid.Column="2">
+                    Grid.Column="1" Grid.Row="0">
                     <Button.ImageSource><!--Notepad20-->
                         <FontImageSource Glyph="&#xf576;" />
                     </Button.ImageSource>
@@ -62,7 +64,7 @@
                     SemanticProperties.Hint="Goes to the Alignment page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
-                    Grid.Column="4">
+                    Grid.Column="2" Grid.Row="0">
                     <Button.ImageSource><!--AlignCenterVertical20-->
                         <FontImageSource Glyph="&#xe02b;" />
                     </Button.ImageSource>
@@ -72,7 +74,7 @@
                     SemanticProperties.Hint="Goes to the Tip Calculator page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
-                    Grid.Column="6">
+                    Grid.Column="3" Grid.Row="0">
                     <Button.ImageSource><!--Calculator20-->
                         <FontImageSource Glyph="&#xf20a;" />
                     </Button.ImageSource>
@@ -82,9 +84,20 @@
                     SemanticProperties.Hint="Goes to the Weather Client page"
                     Clicked="OnNavigateClicked"
                     HorizontalOptions="Center"
-                    Grid.Column="8">
+                    Grid.Column="4" Grid.Row="0">
                     <Button.ImageSource><!--WeatherHaze20-->
                         <FontImageSource Glyph="&#xee41;" />
+                    </Button.ImageSource>
+                </Button>
+
+                <Button x:Name="ToMoviesListBtn"
+                    Padding="5"
+                    SemanticProperties.Hint="Goes to the Weather Client page"
+                    Clicked="OnNavigateClicked"
+                    HorizontalOptions="Center"
+                    Grid.Column="0" Grid.Row="1">
+                    <Button.ImageSource><!--MoviesAndTv24-->
+                        <FontImageSource Glyph="&#xf55a;" />
                     </Button.ImageSource>
                 </Button>
             </Grid>
