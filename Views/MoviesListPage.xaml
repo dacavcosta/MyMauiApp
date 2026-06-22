@@ -7,15 +7,24 @@
              x:DataType="vm:MovieListViewModel"
              Title="Movies"
              BindingContext="{x:Static local:App.MainViewModel}">
-    <ListView ItemsSource="{Binding Movies}" Margin="10" ItemTapped="ListView_ItemTapped">
-        <ListView.ItemTemplate>
-            <DataTemplate>
-                <TextCell Text="{Binding Title}" x:DataType="vm:MovieViewModel">
-                    <TextCell.ContextActions>
-                        <MenuItem Text="Delete" IsDestructive="True" Clicked="MenuItem_Clicked" />
-                    </TextCell.ContextActions>
-                </TextCell>
-            </DataTemplate>
-        </ListView.ItemTemplate>
-    </ListView>
+    <CollectionView ItemsSource="{Binding Movies}" 
+                SelectedItem="{Binding SelectedMovie, Mode=OneWayToSource}" 
+                Margin="10" 
+                SelectionMode="Single"
+                SelectionChanged="CollectionView_SelectionChanged">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="vm:MovieViewModel">
+                        <Grid Padding="10, 5" RowDefinitions="20, 10">
+                            <Label Grid.Row="0"
+                                Text="{Binding Title}"
+                                VerticalOptions="Center"
+                                FontSize="16"/>
+                            <BoxView Grid.Row="1" 
+                                Color="{StaticResource Primary}"
+                                HeightRequest="1" 
+                                VerticalOptions="End"/>
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+    </CollectionView>
 </local:BasePage>

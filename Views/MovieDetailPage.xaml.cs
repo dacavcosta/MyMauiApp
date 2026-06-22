@@ -1,17 +1,10 @@
-using MyMauiApp.ViewModels;
-
 namespace MyMauiApp.Views;
 
-public partial class MovieDetailPage : BasePage, IQueryAttributable
+public partial class MovieDetailPage : BasePage
 {
 	public MovieDetailPage()
 	{
+        BindingContext = App.MainViewModel.SelectedMovie;
 		InitializeComponent();
 	}
-
-    public void ApplyQueryAttributes(IDictionary<string, object> query)
-    {
-        if (query.TryGetValue("Movie", out var movieObj) && movieObj is MovieViewModel movie)
-            BindingContext = movie;
-    }
 }

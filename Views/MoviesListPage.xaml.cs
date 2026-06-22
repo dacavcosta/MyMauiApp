@@ -7,15 +7,14 @@ public partial class MoviesListPage : BasePage
 		InitializeComponent();
 	}
 
-    private async void ListView_ItemTapped(object sender, ItemTappedEventArgs e)
+    private async void CollectionView_SelectionChanged(object sender, SelectionChangedEventArgs e)
     {
-		ViewModels.MovieViewModel movie = (ViewModels.MovieViewModel)e.Item;
-		//await Navigation.PushAsync(new Views.MovieDetailPage(movie));
-        var navigationParameter = new ShellNavigationQueryParameters
-        {
-            {"Movie", movie}
-        };
-        await Shell.Current.GoToAsync("MovieDetailPage", navigationParameter);
+		if(e.CurrentSelection.Count == 0)
+            return;
+
+        await Shell.Current.GoToAsync(nameof(MovieDetailPage));
+
+        ((CollectionView)sender).SelectedItem = null;
     }
 
     private void MenuItem_Clicked(object sender, EventArgs e)
