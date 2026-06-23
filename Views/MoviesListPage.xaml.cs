@@ -17,10 +17,17 @@ public partial class MoviesListPage : BasePage
         ((CollectionView)sender).SelectedItem = null;
     }
 
-    private void MenuItem_Clicked(object sender, EventArgs e)
+    private void DeleteMovie_Clicked(object sender, EventArgs e)
     {
-        MenuItem menuItem = (MenuItem)sender;
-        ViewModels.MovieViewModel movie = (ViewModels.MovieViewModel)menuItem.BindingContext;
-        App.MainViewModel?.DeleteMovie(movie);
+        Button button = (Button)sender;
+        ViewModels.MovieViewModel movie = (ViewModels.MovieViewModel)button.BindingContext;
+        //App.MainViewModel?.DeleteMovie(movie);
+    }
+
+    private void SwipeMovie_Clicked(object sender, EventArgs e)
+    {
+        SwipeItem swipeItem = (SwipeItem)sender;
+        ViewModels.MovieViewModel movie = (ViewModels.MovieViewModel)swipeItem.BindingContext;
+        //App.MainViewModel?.DeleteMovie(movie);
     }
 }

@@ -1,11 +1,14 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using System.Collections.ObjectModel;
+using System.ComponentModel;
+using System.Windows.Input;
 
 namespace MyMauiApp.ViewModels;
 
-public class MovieListViewModel: ObservableObject
+public class MovieListViewModel: ObservableObject, INotifyPropertyChanged
 {
     public ObservableCollection<MovieViewModel> Movies { get; set; }
+    public ICommand DeleteMovieCommand {get; private set;}
     
     private MovieViewModel _selectedMovie;
     public MovieViewModel SelectedMovie
@@ -14,8 +17,12 @@ public class MovieListViewModel: ObservableObject
         set => SetProperty(ref _selectedMovie, value);
     }
 
-    public MovieListViewModel() =>
+    public MovieListViewModel()
+    {
         Movies = [];
+        DeleteMovieCommand = new Command<MovieViewModel>(DeleteMovie);
+    }
+        
 
     public async Task RefreshMovies()
     {
