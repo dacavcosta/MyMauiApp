@@ -37,7 +37,7 @@ public partial class MainPage : ContentPage
 				await Shell.Current.GoToAsync(nameof(AlignmentPage));
 				break;
 			case Button btn when btn == ToTipCalculatorBtn:
-				await Shell.Current.GoToAsync(nameof(TipCalculatorPage));
+				await Shell.Current.GoToAsync(nameof(StdTipCalculatorPage));
 				break;
 			case Button btn when btn == ToMoviesListBtn:
 				await Shell.Current.GoToAsync(nameof(MoviesListPage));
