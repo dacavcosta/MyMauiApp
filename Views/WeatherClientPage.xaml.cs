@@ -2,9 +2,9 @@ using Android.App;
 
 namespace MyMauiApp;
 
-public partial class WeatherClient : BasePage
+public partial class WeatherClientPage : BasePage
 {
-    public WeatherClient()
+    public WeatherClientPage()
     {
         InitializeComponent();
         BindingContext = new Models.WeatherData ();

@@ -1,8 +1,8 @@
 namespace MyMauiApp;
 
-public partial class Alignment : BasePage
+public partial class AlignmentPage : BasePage
 {
-    public Alignment()
+    public AlignmentPage()
     {
         InitializeComponent();
     }

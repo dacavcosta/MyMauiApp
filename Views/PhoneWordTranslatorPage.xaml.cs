@@ -2,11 +2,11 @@
 
 namespace MyMauiApp;
 
-public partial class PhoneWordTranslator : BasePage
+public partial class PhoneWordTranslatorPage : BasePage
 {
     //
 
-    public PhoneWordTranslator()
+    public PhoneWordTranslatorPage()
     {
         InitializeComponent();
     }

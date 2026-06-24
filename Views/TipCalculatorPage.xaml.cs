@@ -2,9 +2,9 @@ using static MyMauiApp.SharedResources;
 
 namespace MyMauiApp;
 
-public partial class TipCalculator : BasePage
+public partial class TipCalculatorPage : BasePage
 {
-    public TipCalculator()
+    public TipCalculatorPage()
     {
         InitializeComponent();
 

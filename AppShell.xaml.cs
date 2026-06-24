@@ -7,11 +7,11 @@ public partial class AppShell : Shell
     public AppShell()
     {
         InitializeComponent();
-        Routing.RegisterRoute(nameof(PhoneWordTranslator), typeof(PhoneWordTranslator));
-        Routing.RegisterRoute(nameof(Notes), typeof(Notes));
-        Routing.RegisterRoute(nameof(Alignment), typeof(Alignment));
-        Routing.RegisterRoute(nameof(TipCalculator), typeof(TipCalculator));
-        Routing.RegisterRoute(nameof(WeatherClient), typeof(WeatherClient));
+        Routing.RegisterRoute(nameof(PhoneWordTranslatorPage), typeof(PhoneWordTranslatorPage));
+        Routing.RegisterRoute(nameof(NotesPage), typeof(NotesPage));
+        Routing.RegisterRoute(nameof(AlignmentPage), typeof(AlignmentPage));
+        Routing.RegisterRoute(nameof(TipCalculatorPage), typeof(TipCalculatorPage));
+        Routing.RegisterRoute(nameof(WeatherClientPage), typeof(WeatherClientPage));
         Routing.RegisterRoute(nameof(MoviesListPage), typeof(MoviesListPage));
         Routing.RegisterRoute(nameof(MovieDetailPage), typeof(MovieDetailPage));
     }

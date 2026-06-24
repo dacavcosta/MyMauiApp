@@ -4,7 +4,7 @@
              xmlns:mi="http://www.aathifmahir.com/dotnet/2022/maui/icons"
              xmlns:local="clr-namespace:MyMauiApp"
              xmlns:cvt="clr-namespace:MyMauiApp.Converters"
-             x:Class="MyMauiApp.WeatherClient">
+             x:Class="MyMauiApp.WeatherClientPage">
     <local:BasePage.Resources>
         <cvt:WeatherConditionsToImageConverter x:Key="WeatherConditionsToImageConverter" />
     </local:BasePage.Resources>

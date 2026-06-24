@@ -2,10 +2,10 @@
 
 namespace MyMauiApp;
 
-public partial class Notes : BasePage
+public partial class NotesPage : BasePage
 {
     string _fileName = Path.Combine(FileSystem.AppDataDirectory, "notes.txt");
-    public Notes()
+    public NotesPage()
     {
         InitializeComponent();
 

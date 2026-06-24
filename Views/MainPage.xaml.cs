@@ -1,4 +1,6 @@
-﻿namespace MyMauiApp;
+﻿using MyMauiApp.Views;
+
+namespace MyMauiApp;
 
 public partial class MainPage : ContentPage
 {
@@ -26,19 +28,19 @@ public partial class MainPage : ContentPage
 		switch (sender)
 		{
 			case Button btn when btn == ToPhoneWordTranslatorBtn:
-				await Shell.Current.GoToAsync("PhoneWordTranslator");
+				await Shell.Current.GoToAsync(nameof(PhoneWordTranslatorPage));
 				break;
 			case Button btn when btn == ToNotesBtn:
-				await Shell.Current.GoToAsync("Notes");
+				await Shell.Current.GoToAsync(nameof(NotesPage));
 				break;
 			case Button btn when btn == ToAlignmentBtn:
-				await Shell.Current.GoToAsync("Alignment");
+				await Shell.Current.GoToAsync(nameof(AlignmentPage));
 				break;
 			case Button btn when btn == ToTipCalculatorBtn:
-				await Shell.Current.GoToAsync("TipCalculator");
+				await Shell.Current.GoToAsync(nameof(TipCalculatorPage));
 				break;
 			case Button btn when btn == ToMoviesListBtn:
-				await Shell.Current.GoToAsync("MoviesListPage");
+				await Shell.Current.GoToAsync(nameof(MoviesListPage));
 				break;
 			default:
 				break;
