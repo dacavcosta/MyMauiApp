@@ -9,15 +9,54 @@
     <Shell.FlyoutIcon>
         <FontImageSource Glyph="&#xf138;" Color="{StaticResource Primary}"/>
     </Shell.FlyoutIcon>
-    <!-- <ShellContent
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="Home" /> -->
+    
     <FlyoutItem Title="Home">
         <FlyoutItem.Icon>
             <FontImageSource Glyph="&#xf480;" Color="{StaticResource Primary}"/>
         </FlyoutItem.Icon>
-        <ShellContent Title="Main Page" ContentTemplate="{DataTemplate pages:MainPage}"/>
-    </FlyoutItem>    
+        <ShellContent Title="Main Page" ContentTemplate="{DataTemplate pages:MainPage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="&#xf1f9;" Color="{StaticResource Primary}"/>
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent Title="Phone Word" ContentTemplate="{DataTemplate pages:PhoneWordTranslatorPage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="&#xe968;" Color="{StaticResource Primary}"/>
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent Title="Notes" ContentTemplate="{DataTemplate pages:NotesPage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="&#xf576;" Color="{StaticResource Primary}"/>
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent Title="Alignment" ContentTemplate="{DataTemplate pages:AlignmentPage}">
+            <ShellContent.Icon>
+                <FontImageSource Glyph="&#xe02b;" Color="{StaticResource Primary}"/>
+            </ShellContent.Icon>
+        </ShellContent>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Tip Calculator">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xf20a;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:StdTipCalculatorPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Weather">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xee41;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:WeatherClientPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Movies">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xf55a;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:MoviesListPage}" />
+    </FlyoutItem> 
+
     <FlyoutItem Title="Astronomy">
         <FlyoutItem.FlyoutIcon>
             <FontImageSource Glyph="&#xf717;" Color="{StaticResource Primary}"/>
@@ -38,6 +77,7 @@
             </ShellContent.Icon>
         </ShellContent>
     </FlyoutItem>
+
     <FlyoutItem Title="About">
         <FlyoutItem.FlyoutIcon>
             <FontImageSource Glyph="&#xe186;" Color="{StaticResource Primary}"/>

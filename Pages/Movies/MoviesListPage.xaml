@@ -20,7 +20,7 @@
                     <SwipeView.RightItems>
                         <SwipeItems>
                             <SwipeItem BackgroundColor="Red"
-                                Command="{Binding DeleteMovieCommand, Source={x:Static local:App.MainViewModel}}"
+                                Command="{Binding DeleteMovieCommand, Source={x:Static app:App.MainViewModel}}"
                                 CommandParameter="{Binding}">
                                 <SwipeItem.IconImageSource>
                                     <FontImageSource Glyph="&#xf34c;"
