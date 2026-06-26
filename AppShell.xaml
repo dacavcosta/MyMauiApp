@@ -3,10 +3,75 @@
     x:Class="MyMauiApp.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:MyMauiApp"
-    Shell.FlyoutBehavior="Disabled"
+    xmlns:pages="clr-namespace:MyMauiApp.Pages"
+    Shell.FlyoutBehavior="Flyout"
     Title="MAUI Examples App">
-        <ShellContent
-            ContentTemplate="{DataTemplate local:MainPage}"
-            Route="Home" />
+    <Shell.FlyoutIcon>
+        <FontImageSource Glyph="&#xf138;" Color="{StaticResource Primary}"/>
+    </Shell.FlyoutIcon>
+    <!-- <ShellContent
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="Home" /> -->
+    
+    <!-- <FlyoutItem Title="Moon Phase">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xf87d;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:MoonPhasePage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="Sunrise">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xee52;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:SunrisePage}" />
+    </FlyoutItem>
+    <FlyoutItem Title="About">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xee52;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:AboutPage}" />
+    </FlyoutItem> -->
+
+    <!-- <TabBar>
+        <Tab Title="Moon Phase">
+            <Tab.Icon>
+                <FontImageSource Glyph="&#xf87d;" Color="{StaticResource Primary}"/>
+            </Tab.Icon>
+            <ShellContent ContentTemplate="{DataTemplate pages:MoonPhasePage}" />
+        </Tab>
+        <Tab Title="Sunrise">
+            <Tab.Icon>
+                <FontImageSource Glyph="&#xee52;" Color="{StaticResource Primary}"/>
+            </Tab.Icon>
+            <ShellContent ContentTemplate="{DataTemplate pages:SunrisePage}"/>
+        </Tab>
+        <Tab Title="About">
+            <Tab.Icon>
+                <FontImageSource Glyph="&#xee52;" Color="{StaticResource Primary}"/>
+            </Tab.Icon>
+            <ShellContent ContentTemplate="{DataTemplate pages:SunrisePage}"/>
+        </Tab>
+    </TabBar> -->
+
+    <FlyoutItem Title="Astronomy">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xf717;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent Title="Moon Phase" ContentTemplate="{DataTemplate pages:MoonPhasePage}">    
+            <ShellContent.FlyoutIcon>
+                <FontImageSource Glyph="&#xf87d;" Color="{StaticResource Primary}"/>
+            </ShellContent.FlyoutIcon>
+        </ShellContent>
+        <ShellContent Title="Sunrise" ContentTemplate="{DataTemplate pages:SunrisePage}">
+            <ShellContent.FlyoutIcon>
+                <FontImageSource Glyph="&#xee52;" Color="{StaticResource Primary}"/>
+            </ShellContent.FlyoutIcon>
+        </ShellContent>
+    </FlyoutItem>
+    <FlyoutItem Title="About">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xee52;" Color="{StaticResource Primary}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:AboutPage}" />
+    </FlyoutItem> 
 </Shell>
