@@ -7,7 +7,7 @@ public partial class App : Application
 	{
 		InitializeComponent();
 
-		Routing.RegisterRoute(nameof(MyMauiApp.MainPage), typeof(MyMauiApp.MainPage));
+		Routing.RegisterRoute(nameof(Pages.MainPage), typeof(Pages.MainPage));
 	}
 
 	protected override Window CreateWindow(IActivationState? activationState)

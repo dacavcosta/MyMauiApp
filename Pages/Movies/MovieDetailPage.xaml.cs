@@ -1,4 +1,4 @@
-namespace MyMauiApp.Views;
+namespace MyMauiApp.Pages;
 
 public partial class MovieDetailPage : BasePage
 {

@@ -1,6 +1,6 @@
 using static MyMauiApp.SharedResources;
 
-namespace MyMauiApp;
+namespace MyMauiApp.Pages;
 
 public partial class TipCalculatorPage : BasePage
 {

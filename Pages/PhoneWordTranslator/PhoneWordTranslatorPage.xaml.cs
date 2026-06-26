@@ -1,6 +1,6 @@
 #nullable enable
 
-namespace MyMauiApp;
+namespace MyMauiApp.Pages;
 
 public partial class PhoneWordTranslatorPage : BasePage
 {

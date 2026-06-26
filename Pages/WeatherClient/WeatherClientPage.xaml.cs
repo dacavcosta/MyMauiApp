@@ -1,6 +1,6 @@
 using Android.App;
 
-namespace MyMauiApp;
+namespace MyMauiApp.Pages;
 
 public partial class WeatherClientPage : BasePage
 {

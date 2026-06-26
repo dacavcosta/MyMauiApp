@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <local:BasePage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             xmlns:local="clr-namespace:MyMauiApp"
-             x:Class="MyMauiApp.NotesPage">
+             xmlns:local="clr-namespace:MyMauiApp.Pages"
+             x:Class="MyMauiApp.Pages.NotesPage">
     <VerticalStackLayout Padding="{OnPlatform iOS='30,60,30,30',Default='30'}" Spacing="10">
         <Switch x:Name="ThemeSwitch"
                 HorizontalOptions="End" />

@@ -1,6 +1,4 @@
-﻿using MyMauiApp.Views;
-
-namespace MyMauiApp;
+﻿namespace MyMauiApp.Pages;
 
 public partial class MainPage : ContentPage
 {

@@ -1,4 +1,4 @@
-﻿using MyMauiApp.Views;
+﻿using MyMauiApp.Pages;
 
 namespace MyMauiApp;
 
@@ -15,5 +15,7 @@ public partial class AppShell : Shell
         Routing.RegisterRoute(nameof(WeatherClientPage), typeof(WeatherClientPage));
         Routing.RegisterRoute(nameof(MoviesListPage), typeof(MoviesListPage));
         Routing.RegisterRoute(nameof(MovieDetailPage), typeof(MovieDetailPage));
+        Routing.RegisterRoute(nameof(AstronomicalBodyPage), typeof(AstronomicalBodyPage));
+        //MauiIcons.Fluent.FluentIcons.Home20
     }
 }
