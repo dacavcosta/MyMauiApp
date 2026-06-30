@@ -4,18 +4,10 @@
              xmlns:local="clr-namespace:MyMauiApp.Pages"
              x:Class="MyMauiApp.Pages.AstronomicalBodyPage"
              Title="Astronomical Data">
-    <local:BasePage.Resources>
-        <ResourceDictionary>
-            <Color x:Key="textColor">White</Color>
-            <Style TargetType="Label">
-                <Setter Property="TextColor" Value="{StaticResource textColor}" />
-            </Style>
-        </ResourceDictionary>
-    </local:BasePage.Resources>
 
-    <!-- <Shell.BackButtonBehavior>
-        <BackButtonBehavior IconOverride="comet.png"/>
-    </Shell.BackButtonBehavior> -->
+    <Shell.BackButtonBehavior>
+        <BackButtonBehavior IconOverride="{StaticResource IconLeftArrow}" />
+    </Shell.BackButtonBehavior>
 
     <Grid RowSpacing="10" ColumnSpacing="10">
         <Grid.ColumnDefinitions>

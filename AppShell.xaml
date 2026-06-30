@@ -8,8 +8,7 @@
     Title="MAUI Examples App">
     <Shell.FlyoutIcon>
         <FontImageSource Glyph="&#xf138;" Color="{StaticResource Primary}"/>
-    </Shell.FlyoutIcon>
-    
+    </Shell.FlyoutIcon>    
     <FlyoutItem Title="Home">
         <FlyoutItem.Icon>
             <FontImageSource Glyph="&#xf480;" Color="{StaticResource Primary}"/>

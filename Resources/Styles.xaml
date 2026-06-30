@@ -2,8 +2,7 @@
 <?xaml-comp compile="true" ?>
 <ResourceDictionary 
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:mi="clr-namespace:MauiIcons.Core;assembly=MauiIcons.Core">
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
 
     <Style TargetType="ActivityIndicator">
         <Setter Property="Color" Value="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
@@ -372,4 +371,23 @@
         <Setter Property="SelectedTabColor" Value="{AppThemeBinding Light={StaticResource DarkGray}, Dark={StaticResource LightGray}}" />
     </Style>
 
+    <FontImageSource x:Key="IconLeftArrow"
+        FontFamily="FluentIcons"
+        Glyph="&#xf15b;" 
+        Color="{StaticResource Primary}" />
+
+    <FontImageSource x:Key="IconSunny"
+        FontFamily="FluentIcons"
+        Glyph="&#xf8a1;" 
+        Color="{AppThemeBinding Light={StaticResource Black}, Dark={StaticResource White}}" />
+
+    <FontImageSource x:Key="IconCloudy"
+        FontFamily="FluentIcons"
+        Glyph="&#xf86e;" 
+        Color="{AppThemeBinding Light={StaticResource Black}, Dark={StaticResource White}}" />
+
+    <FontImageSource x:Key="IconQuestion"
+        FontFamily="FluentIcons"
+        Glyph="&#xf638;" 
+        Color="{AppThemeBinding Light={StaticResource Black}, Dark={StaticResource White}}" />
 </ResourceDictionary>

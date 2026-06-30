@@ -1,4 +1,4 @@
-using Android.App;
+using MyMauiApp.Models;
 
 namespace MyMauiApp.Pages;
 
@@ -7,6 +7,12 @@ public partial class WeatherClientPage : BasePage
     public WeatherClientPage()
     {
         InitializeComponent();
+        
+        if(Application.Current.Resources.TryGetValue("IconQuestion", out object resource))
+        {
+            imgCondition.Source = (FontImageSource)resource;
+        }
+
         BindingContext = new Models.WeatherData ();
     }
 
@@ -15,7 +21,21 @@ public partial class WeatherClientPage : BasePage
         btnRefresh.IsEnabled = false;
         actIsBusy.IsRunning = true;
 
-        BindingContext =  await Services.WeatherServer.GetWeather(txtPostalCode.Text);
+        var weather = await Services.WeatherServer.GetWeather(txtPostalCode.Text);
+        
+        var conditionIcon = weather.Condition switch
+        {
+            WeatherType.Sunny => "IconSunny",
+            WeatherType.Cloudy => "IconCloudy",
+            _ => "IconQuestion",
+        };
+
+        if(Application.Current.Resources.TryGetValue(conditionIcon, out object resource))
+        {
+            imgCondition.Source = (FontImageSource)resource;
+        }
+
+        BindingContext =  weather;
 
         btnRefresh.IsEnabled = true;
         actIsBusy.IsRunning = false;
