@@ -7,21 +7,14 @@ public partial class WeatherClientPage : BasePage
     public WeatherClientPage()
     {
         InitializeComponent();
-<<<<<<< HEAD
-
-=======
         
->>>>>>> main
         if(Application.Current.Resources.TryGetValue("IconQuestion", out object resource))
         {
             imgCondition.Source = (FontImageSource)resource;
         }
 
-<<<<<<< HEAD
         BindingContext = new WeatherData ();
-=======
         BindingContext = new Models.WeatherData ();
->>>>>>> main
     }
 
     private async void btnRefresh_Clicked(object sender, EventArgs e)
