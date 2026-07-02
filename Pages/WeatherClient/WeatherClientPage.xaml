@@ -17,6 +17,18 @@
             <BoxView BackgroundColor="Black" HeightRequest="4" Margin="2,10" />
             <Grid Grid.Row="2" RowDefinitions="Auto, Auto, Auto, Auto, Auto" ColumnDefinitions="Auto, Auto" Margin="0,5,0,0">
                 <Label Grid.Row="0" Grid.Column="0" Text="Condition" VerticalOptions="Center" />
+<<<<<<< HEAD
+=======
+                <!-- <Image x:Name="imgCondition" Grid.Row="0" Grid.Column="1" HeightRequest="25" WidthRequest="25" Source="question.png" HorizontalOptions="Start" /> -->
+                <!-- <mi:MauiIcon Icon="{Binding Condition, Converter={StaticResource WeatherConditionsToImageConverter}}"/> -->
+                <!-- <Image x:Name="imgCondition" Grid.Row="0" Grid.Column="1" HeightRequest="25" WidthRequest="25"
+                    Source="{mi:Fluent Icon={
+                        Binding Condition, Converter={
+                            StaticResource WeatherConditionsToImageConverter}}, 
+                        IconColor={AppThemeBinding
+                            Light={StaticResource Primary}, 
+                            Dark={StaticResource White}}}" /> -->
+>>>>>>> main
                 <Image x:Name="imgCondition" Grid.Row="0" Grid.Column="1" HeightRequest="25" WidthRequest="25" />
                 <Label Grid.Row="1" Grid.Column="0" Text="Temperature" Margin="0,0,20,0" />
                 <Label x:Name="lblTemperature" Grid.Row="1" Grid.Column="1" Text="{Binding Temperature}" />
