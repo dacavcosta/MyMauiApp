@@ -8,7 +8,7 @@
     <local:BasePage.Resources>
         <ResourceDictionary>
             <Color x:Key="textColor">White</Color>
-            <Color x:Key="boxColor">#44FFFFFF</Color>
+            <!-- <Color x:Key="boxColor">#44FFFFFF</Color> -->
             <Style TargetType="Label">
                 <Setter Property="TextColor" Value="{StaticResource textColor}" />
                 <Setter Property="HorizontalOptions" Value="Center" />

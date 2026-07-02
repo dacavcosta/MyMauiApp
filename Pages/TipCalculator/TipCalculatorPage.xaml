@@ -3,6 +3,9 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:local="clr-namespace:MyMauiApp.Pages"
              x:Class="MyMauiApp.Pages.TipCalculatorPage">
+    <Shell.BackButtonBehavior>
+        <BackButtonBehavior IconOverride="{StaticResource IconLeftArrow}" />
+    </Shell.BackButtonBehavior>
     <Grid RowDefinitions="Auto, Auto, Auto, *, Auto, Auto, Auto" ColumnDefinitions="*,*" Padding="40">
         <Label Grid.Row="0" Grid.Column="0" Text="Bill $" VerticalOptions="Center"/>
         <Entry Grid.Row="0" Grid.Column="1" x:Name="billEntry" Keyboard="Numeric" />
