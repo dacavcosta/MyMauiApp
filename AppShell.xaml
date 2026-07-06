@@ -78,6 +78,13 @@
         </ShellContent>
     </FlyoutItem>
 
+    <FlyoutItem Title="People">
+        <FlyoutItem.FlyoutIcon>
+            <FontImageSource Glyph="&#xf007;" Color="{StaticResource Red}"/>
+        </FlyoutItem.FlyoutIcon>
+        <ShellContent ContentTemplate="{DataTemplate pages:PersonPage}" />
+    </FlyoutItem>
+
     <FlyoutItem Title="About">
         <FlyoutItem.FlyoutIcon>
             <FontImageSource Glyph="&#xe186;" Color="{StaticResource Primary}"/>

@@ -1,4 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
+using MyMauiApp.Repositories;
+using MyMauiApp.Services;
 
 namespace MyMauiApp;
 
@@ -21,6 +23,10 @@ public static class MauiProgram
 #if DEBUG
 		builder.Logging.AddDebug();
 #endif
+
+		string dbPath = FileAccessHelper.GetLocalFilesPath("people.db3");
+		builder.Services.AddSingleton<PersonRepository>(s => 
+			ActivatorUtilities.CreateInstance<PersonRepository>(s, dbPath));
 
 		return builder.Build();
 	}

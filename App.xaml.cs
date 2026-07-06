@@ -1,12 +1,17 @@
-﻿namespace MyMauiApp;
+﻿using MyMauiApp.Repositories;
+
+namespace MyMauiApp;
 
 public partial class App : Application
 {
+	public static PersonRepository PersonRepo {get; private set; }
 	public static ViewModels.MovieListViewModel? MainViewModel { get; private set; }
-	public App()
+
+	public App(PersonRepository repo)
 	{
 		InitializeComponent();
-
+		PersonRepo = repo;
+		
 		Routing.RegisterRoute(nameof(Pages.MainPage), typeof(Pages.MainPage));
 	}
 
